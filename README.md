@@ -9,6 +9,8 @@ collection of stb-style single-header C libraries for Muslim applications.
 Currently bound: `prayertimes.h`, giving prayer times for a date and location
 across 21 published calculation methods.
 
+**Documentation:** [muslimtify.org](https://www.muslimtify.org/docs/category/dart)
+
 ## Installation
 
 ```sh
